@@ -1,0 +1,5 @@
+# Used when a Netlify project builds from the repo root (no base directory).
+# Copies the folder matching the project name (bristol-1 -> bristol1) into dist.
+[build]
+  publish = "dist"
+  command = "rm -rf dist && cp -r \"$(echo $SITE_NAME | tr -d '-')\" dist"
