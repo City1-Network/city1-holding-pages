@@ -37,8 +37,12 @@ section{padding:64px 0;border-top:1px solid var(--line)}
 .sub{color:var(--muted);font-size:17px;line-height:1.55;margin:0 0 32px;max-width:640px}
 .towns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .town{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;text-decoration:none;min-height:150px}
+.town.bath,.town.bstoke{background:#1c2433;border-color:#2c3649}
+.town .scene{width:100%;height:auto;margin:0 0 6px}
+.town strong em{font-style:normal;color:#3cc46a}
+.town.any strong em{color:var(--coral)}
 a.town:hover{border-color:var(--coral)}
-.tag{align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--coral);color:var(--ink)}
+.tag{align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:#3cc46a;color:#1c2433}
 .tag.next{background:transparent;color:var(--blush);border:1px solid var(--blush)}
 .town strong{font-family:Unbounded,"Arial Black",sans-serif;font-size:22px;font-weight:800}
 .town span.d{color:var(--muted);font-size:15px;line-height:1.5}
@@ -80,9 +84,15 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 <h2 id="towns">The towns</h2>
 <p class="sub">Each town gets its own name, its own site and one local sponsor, all running on the City1 platform.</p>
 <div class="towns">
-<a class="town" href="https://bath1.co.uk/"><span class="tag">Live</span><strong>Bath1</strong><span class="d">Bath's business events, organisers and awards, checked by hand.</span></a>
-<a class="town" href="https://basingstoke1.co.uk/"><span class="tag">New</span><strong>Basingstoke1</strong><span class="d">The newest town on the network.</span></a>
-<a class="town" href="mailto:hello@city1.co.uk?subject=City1%20in%20my%20town"><span class="tag next">Your town</span><strong>Anywhere1</strong><span class="d">Every other UK town and city is open. Tell us where.</span></a>
+<a class="town bath" href="https://bath1.co.uk/">
+<svg class="scene" aria-hidden="true" viewBox="0 0 240 90"><g fill="none" stroke="#3cc46a" stroke-width="2" stroke-linejoin="round"><path d="M10 80 H230"/><path d="M30 80 V58 H210 V80"/><path d="M60 80 Q80 62 100 80"/><path d="M100 80 Q120 62 140 80"/><path d="M140 80 Q160 62 180 80"/><path d="M38 58 V36 H202 V58"/><path d="M38 36 Q46 24 54 36"/><path d="M186 36 Q194 24 202 36"/><path d="M70 36 V30 H170 V36"/><path d="M84 58 V46 M104 58 V46 M124 58 V46 M144 58 V46 M164 58 V46"/></g></svg>
+<span class="tag">Live</span><strong>Bath<em>1</em></strong><span class="d">Bath's business events, from Walcot to Widcombe, checked by hand.</span></a>
+<a class="town bstoke" href="https://basingstoke1.co.uk/">
+<svg class="scene" aria-hidden="true" viewBox="0 0 240 90"><g fill="none" stroke="#3cc46a" stroke-width="2" stroke-linecap="round"><circle cx="120" cy="45" r="26"/><circle cx="120" cy="45" r="10"/><path d="M10 45 H82 M158 45 H230 M120 4 V7 M120 83 V86"/><path d="M98 20 l6 2 -2 6"/><path d="M146 26 l-2 6 6 2"/><path d="M142 70 l-6 -2 2 -6"/><path d="M94 64 l2 -6 -6 -2"/><path d="M20 38 h10 M44 38 h10 M186 52 h10 M210 52 h10"/></g></svg>
+<span class="tag">New</span><strong>Basingstoke<em>1</em></strong><span class="d">Basingstoke's business events, every roundabout of them.</span></a>
+<a class="town any" href="mailto:hello@city1.co.uk?subject=City1%20in%20my%20town">
+<svg class="scene" aria-hidden="true" viewBox="0 0 240 90"><g fill="none" stroke="#FF5A4E" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round"><path d="M120 8 C106 8 96 18 96 31 C96 49 120 72 120 72 C120 72 144 49 144 31 C144 18 134 8 120 8 Z"/><path d="M40 82 H200"/></g><text x="120" y="38" text-anchor="middle" font-family="Unbounded, Arial Black, sans-serif" font-weight="800" font-size="18" fill="#FF5A4E">?</text></svg>
+<span class="tag next">Your town</span><strong>Yourtown<em>1</em></strong><span class="d">Every other UK town and city is open. Tell us where.</span></a>
 </div>
 </section>
 
