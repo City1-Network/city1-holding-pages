@@ -22,20 +22,22 @@ a{color:inherit}
 header{display:flex;justify-content:space-between;align-items:center;padding:28px 0}
 .logo{display:inline-flex;align-items:center;gap:6px;font-family:Unbounded,"Arial Black",sans-serif;font-weight:800;letter-spacing:-0.03em;line-height:1;text-decoration:none}
 .logo svg{display:block}
-.btn{display:inline-block;background:var(--coral);color:var(--ink);font-weight:600;text-decoration:none;padding:14px 24px;border-radius:999px;font-size:16px;transition:transform .15s ease}
-.btn:hover{transform:translateY(-1px)}
-.btn.ghost{background:transparent;color:var(--white);border:1.5px solid var(--white);padding:12.5px 22px}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--coral);color:var(--ink);font-family:Unbounded,"Arial Black",sans-serif;font-weight:600;font-size:15px;letter-spacing:0.01em;text-decoration:none;padding:16px 22px;border-radius:4px;transition:background .15s ease}
+.btn::after{content:"\2192";font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:18px;line-height:1;transition:transform .15s ease}
+.btn:hover::after{transform:translateX(4px)}
 .btn:focus-visible,.town:focus-visible{outline:3px solid var(--blush);outline-offset:3px}
-.hero{padding:72px 0 88px;display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
+.hero{position:relative;padding:72px 0 88px;display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
 h1{font-family:Unbounded,"Arial Black",sans-serif;font-weight:800;font-size:clamp(38px,6vw,68px);line-height:1.06;letter-spacing:-0.02em;margin:0 0 22px}
 .lede{font-size:clamp(17px,2vw,20px);line-height:1.55;color:var(--muted);margin:0 0 30px;max-width:560px}
 .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero::before{content:"";position:absolute;inset:-100px -20vw -40px -10vw;background:url(/city-lights.svg) center/cover no-repeat;opacity:.7;-webkit-mask-image:radial-gradient(ellipse 55% 60% at 68% 50%,#000 35%,transparent 100%);mask-image:radial-gradient(ellipse 55% 60% at 68% 50%,#000 35%,transparent 100%);pointer-events:none;z-index:0}
+.hero>*{position:relative;z-index:1}
 .mark{display:flex;justify-content:center}
 .mark svg{width:min(100%,340px);height:auto}
 h2{font-family:Unbounded,"Arial Black",sans-serif;font-weight:800;font-size:clamp(24px,3vw,32px);letter-spacing:-0.01em;margin:0 0 12px}
 section{padding:64px 0;border-top:1px solid var(--line)}
 .sub{color:var(--muted);font-size:17px;line-height:1.55;margin:0 0 32px;max-width:640px}
-.towns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.towns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .town{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;text-decoration:none;min-height:150px}
 .town.bath,.town.bstoke{background:#1c2433;border-color:#2c3649}
 .logo-box{display:flex;align-items:center;height:96px;margin:0 0 8px}
@@ -55,7 +57,8 @@ a.town:hover{border-color:var(--coral)}
 .cta p{margin:0;font-size:17px;line-height:1.5;max-width:560px}
 .cta .btn{background:var(--ink);color:var(--white)}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:13.5px;line-height:1.6;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media (max-width:860px){.hero{grid-template-columns:1fr;padding:40px 0 56px}.mark{display:none}.towns,@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+@media (max-width:860px){.hero{grid-template-columns:1fr;padding:40px 0 56px}.mark{display:none}.towns{grid-template-columns:1fr}.cta{padding:32px}header .btn{display:none}}
+@media (prefers-reduced-motion:reduce){.btn,.btn::after{transition:none}}
 </style>
 </head>
 <body>
@@ -80,8 +83,8 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 </div>
 
 <section aria-labelledby="towns">
-<h2 id="towns">The towns</h2>
-<p class="sub">Each town gets its own name, its own site and one local sponsor, all running on the City1 platform.</p>
+<h2 id="towns">Locations</h2>
+<p class="sub">Each location gets its own name, its own site and one local sponsor, all running on the City1 platform.</p>
 <div class="towns">
 <a class="town bath" href="https://bath1.co.uk/">
 <span class="logo-box"><img src="/bath1-logo.svg" alt="Bath1"></span>
@@ -89,9 +92,6 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 <a class="town bstoke" href="https://basingstoke1.co.uk/">
 <span class="logo-box"><img src="/basingstoke1-logo.svg" alt="Basingstoke1"></span>
 <span class="tag">New</span><span class="d">Basingstoke's business events, from the town centre to Chineham.</span></a>
-<a class="town any" href="mailto:hello@city1.co.uk?subject=City1%20in%20my%20town">
-<span class="logo-box any-box">Yourtown<em>1</em></span>
-<span class="tag next">Your town</span><span class="d">Every other UK town and city is open. Tell us where.</span></a>
 </div>
 </section>
 
