@@ -50,17 +50,12 @@ a.town:hover{border-color:var(--coral)}
 .tag.next{background:transparent;color:var(--blush);border:1px solid var(--blush)}
 .town strong{font-family:Unbounded,"Arial Black",sans-serif;font-size:22px;font-weight:800}
 .town span.d{color:var(--muted);font-size:15px;line-height:1.5}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
-.steps h3{font-family:Unbounded,"Arial Black",sans-serif;font-size:17px;font-weight:600;margin:12px 0 8px}
-.steps p{color:var(--muted);line-height:1.55;margin:0;font-size:15.5px}
-.num{font-family:Unbounded,"Arial Black",sans-serif;color:var(--coral);font-weight:800;font-size:15px}
 .cta{background:var(--coral);color:var(--ink);border-radius:24px;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin:16px 0 64px}
 .cta h2{margin:0 0 8px}
 .cta p{margin:0;font-size:17px;line-height:1.5;max-width:560px}
 .cta .btn{background:var(--ink);color:var(--white)}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:13.5px;line-height:1.6;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media (max-width:860px){.hero{grid-template-columns:1fr;padding:40px 0 56px}.mark{display:none}.towns,.steps{grid-template-columns:1fr}.cta{padding:32px}header .btn{display:none}}
-@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+@media (max-width:860px){.hero{grid-template-columns:1fr;padding:40px 0 56px}.mark{display:none}.towns,@media (prefers-reduced-motion:reduce){.btn{transition:none}}
 </style>
 </head>
 <body>
@@ -100,15 +95,6 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 </div>
 </section>
 
-<section aria-labelledby="how">
-<h2 id="how">How it works</h2>
-<p class="sub">We do the heavy lifting, so a town site takes minutes a week, not hours.</p>
-<div class="steps">
-<div><span class="num">01</span><h3>We find the events</h3><p>City1 Scout looks for new business events every week, so the listings stay full and current.</p></div>
-<div><span class="num">02</span><h3>The town approves</h3><p>Listings are checked before they go live, in City1 Desk.</p></div>
-<div><span class="num">03</span><h3>Everyone sees the results</h3><p>City1 Pulse shows visitors, clicks to organisers and new sign-ups each month.</p></div>
-</div>
-</section>
 
 <div class="cta">
 <div><h2>Want City1 in your town?</h2><p>Whether you'd like to sponsor a town or run one, we'd love to hear from you.</p></div>
