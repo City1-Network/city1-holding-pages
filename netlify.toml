@@ -1,5 +1,6 @@
 # Used when a Netlify project builds from the repo root (no base directory).
 # Copies the folder matching the project name (bristol-1 -> bristol1) into dist.
+# city1-network -> city1 (the names city-1 and city1 were taken on Netlify).
 [build]
   publish = "dist"
-  command = "rm -rf dist && cp -r \"$(echo $SITE_NAME | tr -d '-')\" dist"
+  command = "f=$(echo $SITE_NAME | tr -d '-'); [ \"$f\" = city1network ] && f=city1; rm -rf dist && cp -r \"$f\" dist"
