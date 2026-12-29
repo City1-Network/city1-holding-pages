@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>City1: business events, town by town</title>
+<meta name="description" content="City1 gives every UK town its own business events site, run with a local sponsor. Bath1 is live, Basingstoke1 has just joined, and more towns are coming.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="City1: every town in the UK, one network">
+<meta property="og:description" content="Business events, town by town. Bath1 is live and Basingstoke1 has just joined.">
+<meta property="og:url" content="https://city1.co.uk/">
+<meta name="theme-color" content="#0E0F1A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0E0F1A;--card:#1A1C2B;--line:#2A2D40;--coral:#FF5A4E;--blush:#FFD4CF;--white:#FFFFFF;--muted:#B9BCCB}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--ink);color:var(--white);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+header{display:flex;justify-content:space-between;align-items:center;padding:28px 0}
+.logo{display:inline-flex;align-items:center;gap:6px;font-family:Unbounded,"Arial Black",sans-serif;font-weight:800;letter-spacing:-0.03em;line-height:1;text-decoration:none}
+.logo svg{display:block}
+.btn{display:inline-block;background:var(--coral);color:var(--ink);font-weight:600;text-decoration:none;padding:14px 24px;border-radius:999px;font-size:16px;transition:transform .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--white);border:1.5px solid var(--white);padding:12.5px 22px}
+.btn:focus-visible,.town:focus-visible{outline:3px solid var(--blush);outline-offset:3px}
+.hero{padding:72px 0 88px;display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
+.kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);font-weight:600;margin:0 0 18px}
+h1{font-family:Unbounded,"Arial Black",sans-serif;font-weight:800;font-size:clamp(38px,6vw,68px);line-height:1.06;letter-spacing:-0.02em;margin:0 0 22px}
+h1 em{font-style:normal;color:var(--coral)}
+.lede{font-size:clamp(17px,2vw,20px);line-height:1.55;color:var(--muted);margin:0 0 30px;max-width:560px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.mark{display:flex;justify-content:center}
+.mark svg{width:min(100%,340px);height:auto}
+h2{font-family:Unbounded,"Arial Black",sans-serif;font-weight:800;font-size:clamp(24px,3vw,32px);letter-spacing:-0.01em;margin:0 0 12px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.sub{color:var(--muted);font-size:17px;line-height:1.55;margin:0 0 32px;max-width:640px}
+.towns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.town{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;text-decoration:none;min-height:150px}
+a.town:hover{border-color:var(--coral)}
+.tag{align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--coral);color:var(--ink)}
+.tag.next{background:transparent;color:var(--blush);border:1px solid var(--blush)}
+.town strong{font-family:Unbounded,"Arial Black",sans-serif;font-size:22px;font-weight:800}
+.town span.d{color:var(--muted);font-size:15px;line-height:1.5}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.steps h3{font-family:Unbounded,"Arial Black",sans-serif;font-size:17px;font-weight:600;margin:12px 0 8px}
+.steps p{color:var(--muted);line-height:1.55;margin:0;font-size:15.5px}
+.num{font-family:Unbounded,"Arial Black",sans-serif;color:var(--coral);font-weight:800;font-size:15px}
+.cta{background:var(--coral);color:var(--ink);border-radius:24px;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin:16px 0 64px}
+.cta h2{margin:0 0 8px}
+.cta p{margin:0;font-size:17px;line-height:1.5;max-width:560px}
+.cta .btn{background:var(--ink);color:var(--white)}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:13.5px;line-height:1.6;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:860px){.hero{grid-template-columns:1fr;padding:40px 0 56px}.mark{display:none}.towns,.steps{grid-template-columns:1fr}.cta{padding:32px}header .btn{display:none}}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="logo" href="/" aria-label="City1 home" style="font-size:26px">CITY<svg aria-hidden="true" width="22" height="28" viewBox="0 0 48 60"><path d="M24 2 C11 2 2 11 2 23 C2 39 24 58 24 58 C24 58 46 39 46 23 C46 11 37 2 24 2 Z" fill="#FF5A4E"/><text x="24" y="33" text-anchor="middle" font-family="Unbounded, Arial Black, sans-serif" font-weight="800" font-size="24" fill="#0E0F1A">1</text></svg></a>
+<a class="btn" href="mailto:hello@city1.co.uk">Get in touch</a>
+</header>
+
+<main>
+<div class="hero">
+<div>
+<p class="kicker">Business events, town by town</p>
+<h1>Every town in the UK. <em>One network.</em></h1>
+<p class="lede">City1 gives each town its own business events site: every networking breakfast, talk, workshop and awards night in one place, run with a local sponsor. Bath1 is live, Basingstoke1 has just joined, and every other town is open.</p>
+<div class="ctas">
+<a class="btn" href="mailto:hello@city1.co.uk?subject=City1%20in%20my%20town">Bring City1 to your town</a>
+<a class="btn ghost" href="https://bath1.co.uk/">See Bath1</a>
+</div>
+</div>
+<div class="mark" aria-hidden="true">
+<svg viewBox="0 0 48 60"><path d="M24 2 C11 2 2 11 2 23 C2 39 24 58 24 58 C24 58 46 39 46 23 C46 11 37 2 24 2 Z" fill="#FF5A4E"/><text x="24" y="33" text-anchor="middle" font-family="Unbounded, Arial Black, sans-serif" font-weight="800" font-size="24" fill="#0E0F1A">1</text></svg>
+</div>
+</div>
+
+<section aria-labelledby="towns">
+<h2 id="towns">The towns</h2>
+<p class="sub">Each town gets its own name, its own site and one local sponsor, all running on the City1 platform.</p>
+<div class="towns">
+<a class="town" href="https://bath1.co.uk/"><span class="tag">Live</span><strong>Bath1</strong><span class="d">Bath's business events, organisers and awards, checked by hand.</span></a>
+<a class="town" href="https://basingstoke1.co.uk/"><span class="tag">New</span><strong>Basingstoke1</strong><span class="d">The newest town on the network.</span></a>
+<a class="town" href="mailto:hello@city1.co.uk?subject=City1%20in%20my%20town"><span class="tag next">Your town</span><strong>Anywhere1</strong><span class="d">Every other UK town and city is open. Tell us where.</span></a>
+</div>
+</section>
+
+<section aria-labelledby="how">
+<h2 id="how">How it works</h2>
+<p class="sub">We do the heavy lifting, so a town site takes minutes a week, not hours.</p>
+<div class="steps">
+<div><span class="num">01</span><h3>We find the events</h3><p>City1 Scout looks for new business events every week, so the listings stay full and current.</p></div>
+<div><span class="num">02</span><h3>The town approves</h3><p>Listings are checked before they go live, in City1 Desk.</p></div>
+<div><span class="num">03</span><h3>Everyone sees the results</h3><p>City1 Pulse shows visitors, clicks to organisers and new sign-ups each month.</p></div>
+</div>
+</section>
+
+<div class="cta">
+<div><h2>Want City1 in your town?</h2><p>Whether you'd like to sponsor a town or run one, we'd love to hear from you.</p></div>
+<a class="btn" href="mailto:hello@city1.co.uk?subject=City1%20in%20my%20town">Get in touch</a>
+</div>
+</main>
+
+<footer>
+<span>City1 is run by DAKP Connected Limited, registered in England and Wales, company no. 17604861. ICO reg. ZC314080.</span>
+<span>&copy; 2026 DAKP Connected Limited</span>
+</footer>
+</div>
+</body>
+</html>
