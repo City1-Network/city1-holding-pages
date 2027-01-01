@@ -114,8 +114,9 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 
 <footer>
 <span>City1 is run by DAKP Connected Limited, registered in England and Wales, company no. 17604861. ICO reg. ZC314080.</span>
-<span>&copy; 2026 DAKP Connected Limited</span>
+<span>&copy; <span id="year">2027</span> DAKP Connected Limited</span>
 </footer>
 </div>
+<script>document.getElementById('year').textContent=Math.max(2027,new Date().getFullYear())</script>
 </body>
 </html>
